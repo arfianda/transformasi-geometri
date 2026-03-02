@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Baca gambar
-image = cv2.imread('images (2).jpg')
+image = cv2.imread('images.jpg')
 if image is None:
     raise FileNotFoundError("Gambar tidak ditemukan. Cek path/nama file.")
 
